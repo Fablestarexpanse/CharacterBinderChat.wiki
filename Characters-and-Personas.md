@@ -45,7 +45,28 @@ On a character's card: **PNG** (a Tavern card with the art embedded) or **JSON**
 Agnai, Venus, Backyard, RisuAI or generic JSON; the export menu says which fields each site drops. **Export library**
 saves everything as one `.zip` that imports back.
 
-Voices and image looks are yours, not part of the card, so they are not exported.
+Their image look (tags, LoRAs, seed) travels inside the card, in a FableChat field other apps ignore. Their voice and
+contact settings do not.
+
+### A card to share
+
+**Card** on a character makes a collectible card the size of a Magic card: 63 × 88 mm at 300 DPI (744 × 1039), marked
+so it prints at true size. ComfyUI draws the face from what you choose:
+
+- **Drawn with:** **MOSS-Image** letters the name (and a line about them) into the art exactly; **Your picture
+  settings** uses their LoRA, reference pictures and likeness so it looks most like them, and the name is laid over the
+  picture afterwards.
+- **Art style** (painted fantasy, anime, cinematic photo, watercolour, comic ink, noir, neon sci-fi, art nouveau,
+  storybook, or your own), **Border** (none, thin, filigree, holographic foil, art deco, sci-fi panel, vines, or your
+  own), **Text on the card** (name, name and a line, or none), where the name goes, what is **behind them** and
+  **anything else**.
+
+**Generate art** draws it; press it again for another. The art is kept with the character, so the next export reuses
+it; until there is some, their portrait is used. The two prompts behind it can be edited in **Settings → Prompts**.
+
+**Download card** saves `Name.card.png`. Any SillyTavern-style app opens it as an ordinary character card. FableChat
+also packs in their plain portrait (so importing gives back the picture, not the card face), their reference pictures,
+and any saved first messages you tick; importing it brings those back.
 
 ## Personas: who you are
 

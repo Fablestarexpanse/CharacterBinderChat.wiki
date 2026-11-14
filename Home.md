@@ -11,11 +11,11 @@ remembers what happens in each story, and can give characters faces, voices and 
 |---|---|
 | [Getting started](Getting-Started) | Installing, the first run, the demo story, updating |
 | [Choosing a chat model](Chat-Models) | Ollama, LM Studio, OpenRouter, custom model ids, the picture reader |
-| [Characters and personas](Characters-and-Personas) | The Library, making and editing characters, who *you* are, importing and exporting cards |
+| [Characters and personas](Characters-and-Personas) | The Library, making and editing characters, who *you* are, importing and exporting cards, cards to share |
 | [Lorebooks and scenarios](Lorebooks-and-Scenarios) | World details that appear when they are mentioned, and reusable scene setups |
 | [How memory works](Memory) | Core Memory, the knowledge graph, pinning and locking facts, Peek Prompt, branching |
 | [Texts, calls and pictures](Texts-Calls-and-Pictures) | Characters who text and call you, photos both ways, the picture reader |
-| [Images and video](Images-and-Video) | ComfyUI, workflows, a character's look, likeness, Image Studio, clips |
+| [Images and video](Images-and-Video) | ComfyUI, workflows, a character's look, likeness, Image Studio, comic pages, clips |
 | [Voice and the narrator](Voice-and-Narrator) | Setting up voice, giving characters a voice, Play, Read aloud, the narrator |
 | [Settings, data and backup](Settings-and-Backup) | The Settings tabs, backups, using FableChat from another device |
 | [AI agents (MCP)](AI-Agents-MCP) | Letting Claude or another agent build your characters |
